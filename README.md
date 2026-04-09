@@ -28,7 +28,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/your-username/qianfan-cli.git
+git clone https://github.com/Atlantis010208/qianfan-cli.git
 cd qianfan-cli
 
 # 安装依赖
