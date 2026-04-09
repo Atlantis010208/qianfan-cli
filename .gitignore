@@ -1,0 +1,24 @@
+# 依赖
+node_modules/
+
+# 输出数据
+output/*.json
+output/*.csv
+
+# 凭证配置（敏感信息）
+config.json
+.qianfan-cli/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+npm-debug.log*

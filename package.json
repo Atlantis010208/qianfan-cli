@@ -1,0 +1,25 @@
+{
+  "name": "qianfan-cli",
+  "version": "1.0.0",
+  "description": "小红书千帆客服聊天记录抓取命令行工具",
+  "main": "src/index.js",
+  "bin": {
+    "qianfan-cli": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["xiaohongshu", "qianfan", "cli", "chat-export"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "chalk": "^4.1.2",
+    "dayjs": "^1.11.10",
+    "json2csv": "^5.0.7"
+  }
+}
